@@ -41,7 +41,8 @@ GROUP BY category
 ORDER BY total_product DESC
 
 /*4. Mengenal Pelanggan dan Pesanan
-Tim CRM ingin melihat pelanggan yang melakukan pemesanan. Gabungkan tabel users dan orders untuk menampilkan ID pesanan, status pesanan, tanggal pesanan dibuat, serta nama depan dan nama belakang pelanggan.*/
+Tim CRM ingin melihat pelanggan yang melakukan pemesanan. 
+Gabungkan tabel users dan orders untuk menampilkan ID pesanan, status pesanan, tanggal pesanan dibuat, serta nama depan dan nama belakang pelanggan.*/
 
 SELECT 
         o.order_id AS ID_Pesanan,
@@ -54,7 +55,8 @@ INNER JOIN `bigquery-public-data.thelook_ecommerce.users` AS u
 ON o.user_id = u.id
 
 /*5. Analisis Penjualan per Kategori
-Manajer bisnis ingin mengetahui kategori produk dengan nilai penjualan terbesar. Gabungkan tabel order_items dan products, lalu hitung total nilai penjualan berdasarkan kategori.Tampilkan kategori dan total penjualan, kemudian urutkan dari nilai terbesar.*/
+Manajer bisnis ingin mengetahui kategori produk dengan nilai penjualan terbesar. 
+Gabungkan tabel order_items dan products, lalu hitung total nilai penjualan berdasarkan kategori.Tampilkan kategori dan total penjualan, kemudian urutkan dari nilai terbesar.*/
 
 SELECT 
         pr.category AS Category,
