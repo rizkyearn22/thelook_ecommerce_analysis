@@ -5,6 +5,7 @@ Project ini ditujukan untuk menganalisa data dari The Look Ecommerce untuk memah
 yang berkontribusi terhadap penjualan.
 
 **Dataset**
+
 Biq Query Public Data - thelook_ecommerce
 
 **Tools**
